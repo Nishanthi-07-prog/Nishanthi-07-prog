@@ -2,21 +2,35 @@
 
 **Aspiring Data Analyst** | BSc Mathematics graduate | Chennai, India
 
-I enjoy turning data into clear insights using statistics and visualization. I'm currently building my skills and portfolio in data analytics and am open to entry-level opportunities.
+I enjoy turning data into clear insights using SQL, Python, statistics and visualization. I build end-to-end analytics projects and am open to entry-level data analyst roles.
 
 ## 🛠️ Skills
-- **Data analysis:** MS Excel, Google Sheets
-- **Programming:** Python, R (basics)
-- **Currently learning:** SQL, Power BI, Pandas, NumPy
+- **Languages:** Python, SQL (SQLite), R (basics)
+- **Data analysis:** pandas, Excel (pivot tables, formulas, data cleaning), Google Sheets
+- **Visualization & BI:** Power BI, matplotlib, Streamlit
+- **Statistics & ML:** descriptive statistics, chi-square testing, logistic regression (scikit-learn)
+- **AI / LLM:** Gemini API integration, prompt design
+- **Tools:** GitHub, VS Code, Jupyter-style workflows
+- **Currently learning:** NumPy, machine learning, NLP
 
 ## 📊 Projects
-- [**Women's Empowerment Across Generations**](https://github.com/Nishanthi-07-prog/womens-empowerment-analysis): survey data collection and statistical analysis using R and Python
-- [**Factors Influencing Career Choices**](https://github.com/Nishanthi-07-prog/career-choices-analysis): statistical analysis with bar charts and pie charts in Excel
-### Customer Churn Prediction Dashboard | Python, Power BI
+
+### [AI Business Analyst Assistant](https://github.com/Nishanthi-07-prog/ai-business-analyst-assistant) | Python, SQL, pandas, Streamlit, Gemini API
+- Built an assistant that answers questions like "Why did revenue drop in March?" using an LLM to understand the question and SQL/pandas to calculate the facts.
+- Broke down the revenue drop by category, customer, order volume and average order value, finding a 45% Electronics decline behind a 36.8% monthly drop.
+- Designed the LLM to explain only verified results, so it cannot invent numbers, and added automatic retries for API errors.
+- Created a Streamlit web app with an insight summary and a revenue chart highlighting the problem month.
+
+### [Customer Churn Prediction Dashboard](https://github.com/Nishanthi-07-prog/churn-prediction-dashboard) | Python, Power BI
 - Built a logistic regression model on 7,043 telecom customers to predict each customer's churn probability and risk level (Low / Medium / High).
 - Designed a 3-page Power BI dashboard: overview, Key Influencers analysis, and a high-risk customer list.
 - Found that month-to-month customers are about 6x more likely to churn, with a 26.54% overall churn rate.
-- [View on GitHub](https://github.com/Nishanthi-07-prog/churn-prediction-dashboard)
+
+### [Women's Empowerment Across Generations](https://github.com/Nishanthi-07-prog/womens-empowerment-analysis) | R, Python, Excel
+- Surveyed 435 respondents, cleaned the data to 385 valid responses in Excel, and compared three generations (grandmothers, mothers, daughters).
+- Ran chi-square tests in R and Python and visualized findings with bar and line charts.
+- Found that financial independence through employment was the most cited factor in empowerment.
+
 *(More projects coming soon.)*
 
 ## 🎓 Certifications
@@ -27,5 +41,4 @@ I enjoy turning data into clear insights using statistics and visualization. I'm
 
 ## 📫 Contact
 - Email: nishanthikuriyagose@gmail.com
-- LinkedIn: www.linkedin.com/in/
-nishanthi-kuriyagose-b96431316
+- LinkedIn: [Nishanthi Kuriyagose](https://www.linkedin.com/in/nishanthi-kuriyagose-b96431316)
