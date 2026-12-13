@@ -20,6 +20,7 @@ I enjoy turning data into clear insights using SQL, Python, statistics and visua
 - Broke down the revenue drop by category, customer, order volume and average order value, finding a 45% Electronics decline behind a 36.8% monthly drop.
 - Designed the LLM to explain only verified results, so it cannot invent numbers, and added automatic retries for API errors.
 - Created a Streamlit web app with an insight summary and a revenue chart highlighting the problem month.
+- Wrote SQL using JOINs, CTEs, window functions (LAG, RANK) and CASE WHEN to compute month-over-month revenue change and identify the customers and categories behind a 36.8% drop.
 
 ### [Customer Churn Prediction Dashboard](https://github.com/Nishanthi-07-prog/churn-prediction-dashboard) | Python, Power BI
 - Built a logistic regression model on 7,043 telecom customers to predict each customer's churn probability and risk level (Low / Medium / High).
