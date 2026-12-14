@@ -28,6 +28,7 @@ I enjoy turning data into clear insights using SQL, Python, statistics and visua
 - Found that month-to-month customers are about 6x more likely to churn, with a 26.54% overall churn rate.
 - Wrote DAX measures (CALCULATE, DIVIDE, AVERAGE) to calculate churn rate, revenue lost and revenue at risk.
 - Used Power Query to create tenure groups and DAX to calculate churn, revenue lost and revenue at risk measures.
+- Designed a star schema in Power BI (1 fact table, 3 dimension tables) and documented data lineage from raw CSV to dashboard.
 
 ### [Women's Empowerment Across Generations](https://github.com/Nishanthi-07-prog/womens-empowerment-analysis) | R, Python, Excel
 - Surveyed 435 respondents, cleaned the data to 385 valid responses in Excel, and compared three generations (grandmothers, mothers, daughters).
